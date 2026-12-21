@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="RAEtoTXT.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="53"/>
+        <CursorPos X="29" Y="77"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="3">
+      <Position>
+        <Filename Value="RAEtoTXT.lpr"/>
+        <Caret Line="78" Column="23" TopLine="48"/>
+      </Position>
+      <Position>
+        <Filename Value="RAEtoTXT.lpr"/>
+        <Caret Line="17" Column="28" TopLine="3"/>
+      </Position>
+      <Position>
+        <Filename Value="RAEtoTXT.lpr"/>
+        <Caret Line="20" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="RAEtoTXT.lpr"/>
+        <Caret Line="77" Column="39" TopLine="49"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
